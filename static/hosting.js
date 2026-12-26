@@ -1,21 +1,21 @@
-/* BoarED hosting map — edit this file after uploading the game sites.
+/* BoarED hosting map — game id -> GitHub Pages site.
  *
- * Leave an entry commented out (or the whole map empty) to load that game from
- * this same site at games/<id>/index.html. That is what `python serve.py` uses
- * for local preview, and it also works if you upload the games/ folder next to
- * the menu on one host.
+ * Each game is published as its own GitHub Pages project site under
+ * https://oqureqzz.github.io/. Keep the trailing slash on every URL.
  *
- * For split GitHub Pages hosting, create one repository per game (see README.md),
- * upload the matching games/<id>/ folder to its root, enable Pages, then
- * uncomment the line and replace YOURNAME with your GitHub username:
+ * If an entry is commented out, that game falls back to games/<id>/index.html
+ * on the menu site (which only works if the games/ folder is uploaded next to
+ * the menu). Local preview: `python serve.py` serves this file as an empty map
+ * so the local games/ folder is used, and `python serve.py --split` generates
+ * a map pointing at the local split game server.
  */
 window.BOARED_HOSTS = {
-  // 'postal2':      'https://YOURNAME.github.io/boared-postal2/',
-  // 'happywheels':  'https://YOURNAME.github.io/boared-happy-wheels/',
-  // 'gta-v':        'https://YOURNAME.github.io/boared-gta-v/',
-  // 'cs2':          'https://YOURNAME.github.io/boared-cs2/',
-  // 'codz':         'https://YOURNAME.github.io/boared-cod-zombies/',
-  // 'celeste':      'https://YOURNAME.github.io/boared-celeste/',
-  // 'cruelty':      'https://YOURNAME.github.io/boared-cruelty-squad/',
-  // 'minecraft':    'https://YOURNAME.github.io/boared-minecraft/'
+  'postal2':     'https://oqureqzz.github.io/boared-postal2/',
+  'gta-v':       'https://oqureqzz.github.io/boared-gta-v/',
+  'happywheels': 'https://oqureqzz.github.io/boared-happy-wheels/',
+  'cs2':         'https://oqureqzz.github.io/boared-cs2/',
+  'codz':        'https://oqureqzz.github.io/boared-cod-zombies/',
+  'celeste':     'https://oqureqzz.github.io/boared-celeste/',
+  'cruelty':     'https://oqureqzz.github.io/boared-cruelty-squad/',
+  'minecraft':   'https://oqureqzz.github.io/boared-minecraft/'
 };
