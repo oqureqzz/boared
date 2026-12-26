@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Player — BoarED</title>
+  <meta name="theme-color" content="#070707">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="static/style.css">
+</head>
+<body class="player-body">
+  <header class="player-bar">
+    <a class="brand" href="index.html" aria-label="Back to BoarED catalogue">
+      <img class="brand-mark" src="img/boar-mark.svg" alt="" width="26" height="26">
+      <span class="brand-text">Boar<span class="brand-red">ED</span></span>
+    </a>
+    <div class="player-id">
+      <span class="player-rank" id="p-rank" aria-hidden="true"></span>
+      <h1 id="p-title">Loading…</h1>
+      <span class="badge player-badge" id="p-badge" hidden></span>
+    </div>
+    <div class="player-actions">
+      <button class="btn btn-ghost" id="btn-info" type="button" aria-expanded="false" aria-controls="info-panel">
+        <span class="label-long">Info &amp; controls</span><span class="label-short">Info</span>
+      </button>
+      <button class="btn btn-ghost hide-sm" id="btn-reload" type="button">Reload</button>
+      <a class="btn btn-ghost hide-sm" id="btn-tab" href="#" target="_blank" rel="noopener">New tab</a>
+      <button class="btn btn-ghost" id="btn-full" type="button">Fullscreen</button>
+    </div>
+  </header>
+
+  <main class="stage" id="stage">
+    <iframe id="game-frame" title="Game player" hidden allow="autoplay; fullscreen; gamepad; clipboard-write; pointer-lock"></iframe>
+
+    <div class="stage-overlay" id="stage-loading" hidden>
+      <span class="loading-mark" aria-hidden="true"></span>
+      <strong class="loading-title" id="loading-title"></strong>
+      <p class="loading-hint" id="loading-hint"></p>
+    </div>
+
+    <div class="stage-overlay is-scroll" id="stage-panel" hidden></div>
+  </main>
+
+  <div class="panel-scrim" id="panel-scrim" hidden></div>
+  <aside class="info-panel" id="info-panel" aria-label="Game information" hidden></aside>
+
+  <noscript>
+    <div class="stage-overlay">
+      <strong class="loading-title">JavaScript is required</strong>
+      <p class="loading-hint">Enable JavaScript to use the player, or open a game directly from the <a href="index.html">catalogue</a>.</p>
+    </div>
+  </noscript>
+
+  <script src="static/hosting.js"></script>
+  <script src="static/games.js"></script>
+  <script src="static/site.js"></script>
+</body>
+</html>

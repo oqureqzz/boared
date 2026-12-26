@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BoarED — Browser Game Portal</title>
+  <meta name="description" content="BoarED is a red-and-black browser game portal: Postal 2, GTA V, Happy Wheels, Counter-Strike 2, Call of Duty Zombies, Celeste, Cruelty Squad and Minecraft, all playable in one tab.">
+  <meta name="theme-color" content="#070707">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#games">Skip to games</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="index.html" aria-label="BoarED home">
+        <img class="brand-mark" src="img/boar-mark.svg" alt="" width="28" height="28">
+        <span>Boar<span class="brand-red">ED</span></span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="eyebrow">Red-and-black browser game portal</p>
+          <h1 id="hero-title">Eight legends.<br><span>One tab.</span></h1>
+          <p class="lede">Postal 2, GTA V, Happy Wheels, Counter-Strike 2, Call of Duty Zombies, Celeste, Cruelty Squad and Minecraft — the browser ports that matter, collected in one place. Every title runs in the browser, and the boar is already on the sticks.</p>
+          <div class="hero-actions">
+            <a class="btn btn-red" href="#games">Browse games</a>
+            <a class="btn btn-ghost" href="play.html?game=gta-v">Play GTA V</a>
+          </div>
+        </div>
+
+        <figure class="hero-art">
+          <img src="img/boar-mascot.svg" alt="A red wild boar holding a game controller and playing a game on a screen" width="800" height="800">
+          <figcaption>BoarED is on the sticks. Pick a game and press Play.</figcaption>
+        </figure>
+      </div>
+
+      <div class="wrap hero-stats-wrap">
+        <dl class="hero-stats" aria-label="Portal facts">
+          <div>
+            <dt>Games</dt>
+            <dd>08</dd>
+          </div>
+          <div>
+            <dt>In browser</dt>
+            <dd>08</dd>
+          </div>
+          <div>
+            <dt>Self-hosted</dt>
+            <dd>07</dd>
+          </div>
+          <div>
+            <dt>Web port</dt>
+            <dd>01</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Catalogue -->
+    <section class="section" id="games" aria-labelledby="games-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">The catalogue</p>
+            <h2 id="games-title">Pick your game</h2>
+          </div>
+          <p class="section-note">Ordered by priority. Every title opens in a full-window player with controls and details one click away.</p>
+        </div>
+
+        <div class="toolbar">
+          <div class="search">
+            <label class="sr-only" for="search">Search games</label>
+            <span class="search-icon" aria-hidden="true"></span>
+            <input class="search-input" id="search" type="search" placeholder="Search games, studios, genres…" autocomplete="off" spellcheck="false">
+          </div>
+          <div class="chips" id="chips" role="group" aria-label="Filter games"></div>
+        </div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+
+        <div class="grid" id="game-grid"></div>
+
+        <div class="empty" id="empty" hidden>
+          <h3>No games match</h3>
+          <p>Try another search or clear the filters to see all eight titles.</p>
+          <button class="btn btn-ghost btn-sm" id="clear-filters" type="button">Clear filters</button>
+        </div>
+
+        <noscript>
+          <div class="empty">
+            <h3>JavaScript is off</h3>
+            <p>The catalogue needs JavaScript, but you can open any game directly:</p>
+            <p>
+              <a href="games/postal2/index.html">Postal 2</a> ·
+              <a href="games/gta-v/index.html">GTA V</a> ·
+              <a href="games/happy-wheels/index.html">Happy Wheels</a> ·
+              <a href="games/cs2/index.html">Counter-Strike 2</a> ·
+              <a href="games/cod-zombies/index.html">CoD Zombies</a> ·
+              <a href="games/celeste/index.html">Celeste</a> ·
+              <a href="games/cruelty-squad/index.html">Cruelty Squad</a> ·
+              <a href="games/minecraft/index.html">Minecraft</a>
+            </p>
+          </div>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section-alt" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Under the hood</p>
+            <h2 id="about-title">About this portal</h2>
+          </div>
+          <p class="section-note">What is stored on the BoarED hosts, what streams in on demand, and who made the ports.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="info-card">
+            <h3>What lives on the BoarED hosts</h3>
+            <p>Every game runs in the browser. This menu is one static site, and each of the eight games has its own static folder ready for its own GitHub Page. Seven game folders are hosted by BoarED — five complete local builds plus the Postal 2 runtime and the CS2GO frontend, which stream their large data on demand. GTA V is a small settings wrapper around the community PlayGTA5 web port.</p>
+            <ul class="info-list">
+              <li>Happy Wheels (122 MB), Celeste (746 MB), Cruelty Squad (586 MB), Kino der Toten (799 MB) and EaglercraftX (20 MB) are complete local builds.</li>
+              <li>Postal 2 ships its 150 MB WebAssembly runtime here; the 4.8 GB game data streams on demand from the upstream mirror.</li>
+              <li>CS2GO ships its 15 MB frontend here; maps and weapon assets stream from the CS2GO CDN when a match loads.</li>
+              <li>GTA V is a ~15 KB wrapper page with FPS, resolution, shadows and profile controls; the game itself streams from <code>gta5-87g.pages.dev</code>.</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <h3>What streams from upstream</h3>
+            <p>A few ports keep their multi-gigabyte data with the upstream project and fetch it when you play. These titles need an internet connection.</p>
+            <ul class="info-list">
+              <li><strong>Postal 2</strong> — game data chunks (4.8 GB) come from the <code>web-ports/postal-2</code> mirror on raw.githubusercontent.com; the first launch can pull several gigabytes before the first level appears.</li>
+              <li><strong>Counter-Strike 2</strong> — models, textures and maps come from the official CS2GO asset CDN (<code>a.cs2go.3kh0.net</code>).</li>
+              <li><strong>GTA V</strong> — the PlayGTA5 port and its game data are served by <code>gta5-87g.pages.dev</code>; the port needs WebGPU and a network that can reach it.</li>
+              <li><strong>Minecraft</strong> — singleplayer is fully local; multiplayer connects to the public servers listed in the game's menu.</li>
+              <li>Everything else is loaded from the BoarED game hosts only.</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <h3>Hosting &amp; headers</h3>
+            <p>The site is split into two kinds of static folder: <code>menu/</code> for this catalogue and player, and <code>games/&lt;id&gt;/</code> for each game. Upload <code>menu/</code> to one GitHub Pages repository and each game folder to its own repository, then list the game URLs in <code>menu/static/hosting.js</code>.</p>
+            <ul class="info-list">
+              <li>Preview locally with <code>python serve.py</code> (single origin) or <code>python serve.py --split</code> (menu and games on separate ports, like GitHub Pages).</li>
+              <li>Every game folder is under GitHub Pages' 1 GB site limit and no file is over 100 MB. <code>.nojekyll</code> files are included.</li>
+              <li><code>README.md</code> has the step-by-step GitHub Pages upload guide, nginx/Caddy/Apache notes, full credits and hosting details.</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <h3>Credits &amp; legal</h3>
+            <p>These are fan-made browser ports. Credit belongs to their authors: <strong>thirstygithub/postal2</strong> (data mirror: <strong>web-ports/postal-2</strong>), <strong>shadany7824/playgta5</strong> (GTA V browser port), <strong>Nawsif/host</strong> (Happy Wheels build), <strong>3kh0/cs2go</strong>, <strong>GoofyAhhBro69420/COD-ZOMBIES</strong>, <strong>MercuryWorkshop/celeste-wasm</strong> (Webleste frontend; asset mirror: <strong>gamebackup/celeste</strong>), <strong>web-ports/cruelty-squad</strong> and <strong>Sunny235236/Eaglercraft-1.8.8</strong>.</p>
+            <p>The BoarED boar mascot and the red-and-black GTA V cover art are original artwork made for this portal. Game key art and trademarks belong to their respective publishers and are used for identification only; this is an unofficial fan portal and is not affiliated with or endorsed by any of them.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-in">
+      <div>
+        <a class="brand" href="index.html" aria-label="BoarED home">
+          <img class="brand-mark" src="img/boar-mark.svg" alt="" width="28" height="28">
+          <span>Boar<span class="brand-red">ED</span></span>
+        </a>
+        <p class="footer-note">Red and black, nothing else. Fan-made browser ports; GTA V streams from the community PlayGTA5 port at gta5-87g.pages.dev.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+        <a href="play.html?game=gta-v">GTA V</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Game details dialog -->
+  <dialog class="modal" id="game-dialog" aria-labelledby="dlg-title">
+    <div class="modal-scroll" id="game-dialog-content"></div>
+  </dialog>
+
+  <script src="static/hosting.js"></script>
+  <script src="static/games.js"></script>
+  <script src="static/site.js"></script>
+</body>
+</html>

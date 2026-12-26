@@ -1,0 +1,25 @@
+# BoarED — cache/security headers for Netlify-style hosts (Netlify, Cloudflare Pages).
+# GitHub Pages ignores this file; it is optional. On nginx / Apache / Caddy use the
+# equivalents documented in README.md. No COOP/COEP headers are needed: every game
+# on BoarED runs without cross-origin isolation.
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/
+  Cache-Control: public, max-age=0, must-revalidate
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+/play.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/static/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/img/*
+  Cache-Control: public, max-age=604800
+
+# GTA V fallback wrapper (only used when games/gta-v is not on its own host)
+/games/gta-v/*
+  Cache-Control: public, max-age=0, must-revalidate
