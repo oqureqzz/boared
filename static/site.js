@@ -45,10 +45,6 @@
     return g.path;
   }
 
-  function badgeHTML(g) {
-    return '<span class="badge badge-live">' + esc(g.badge) + '</span>';
-  }
-
   function controlsHTML(g) {
     return (g.controls || []).map(function (c) {
       return '<div class="control"><span class="keys">' + esc(c[0]) + '</span><span class="act">' + esc(c[1]) + '</span></div>';
@@ -100,7 +96,6 @@
       '<button class="card-cover" type="button" data-action="details" aria-label="View details for ' + esc(g.title) + '">' +
         '<img src="' + esc(g.cover) + '" alt="' + esc(g.title) + ' key art" width="1280" height="720" loading="lazy">' +
         '<span class="rank-chip">' + esc(g.rank) + '</span>' +
-        badgeHTML(g) +
       '</button>' +
       '<div class="card-body">' +
         '<h3 class="card-title"><button type="button" data-action="details">' + esc(g.title) + '</button></h3>' +
@@ -138,7 +133,7 @@
     }
     return '<button class="modal-close" type="button" data-action="dlg-close" aria-label="Close details">×</button>' +
       gallery +
-      '<div class="dlg-top"><span class="rank-chip">' + esc(g.rank) + '</span>' + badgeHTML(g) + '</div>' +
+      '<div class="dlg-top"><span class="rank-chip">' + esc(g.rank) + '</span></div>' +
       '<h2 class="dlg-title" id="dlg-title">' + esc(g.title) + '</h2>' +
       '<p class="dlg-meta">' + esc(g.studio) + ' · ' + esc(g.year) + ' · ' + esc(g.genre) + '</p>' +
       '<p class="dlg-long">' + esc(g.long) + '</p>' +
@@ -260,13 +255,11 @@
     var stage = document.getElementById('stage');
     var titleEl = document.getElementById('p-title');
     var rankEl = document.getElementById('p-rank');
-    var badgeEl = document.getElementById('p-badge');
 
     function showNotFound(message) {
       document.title = 'Game not found — BoarED';
       titleEl.textContent = 'Game not found';
       rankEl.textContent = '';
-      badgeEl.hidden = true;
       loading.hidden = true;
       frame.hidden = true;
       btnInfo.hidden = true;
@@ -292,9 +285,6 @@
     document.title = g.title + ' — BoarED';
     titleEl.textContent = g.title;
     rankEl.textContent = g.rank;
-    badgeEl.className = 'badge player-badge badge-live';
-    badgeEl.textContent = g.badge;
-    badgeEl.hidden = false;
 
     /* ---- info panel ---- */
 

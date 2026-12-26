@@ -118,7 +118,7 @@ button {
 }
 
 /* --------------------------------------------------------------------------
-   Buttons, badges, chips
+   Buttons, chips
    -------------------------------------------------------------------------- */
 
 .btn {
@@ -169,26 +169,6 @@ button {
 
 .btn-block {
   width: 100%;
-}
-
-.badge {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.32rem 0.56rem;
-  border: 1px solid;
-  border-radius: 6px;
-  font-size: 0.63rem;
-  font-weight: 800;
-  letter-spacing: 0.11em;
-  line-height: 1.2;
-  text-transform: uppercase;
-  white-space: nowrap;
-}
-
-.badge-live {
-  color: #fff;
-  background: rgba(7, 7, 7, 0.86);
-  border-color: var(--red);
 }
 
 .rank-chip {
@@ -373,7 +353,7 @@ button {
 
 .hero-stats {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -611,12 +591,6 @@ button {
   position: absolute;
   top: 12px;
   left: 12px;
-}
-
-.card-cover .badge {
-  position: absolute;
-  top: 14px;
-  right: 12px;
 }
 
 .card-body {
@@ -1088,10 +1062,6 @@ button {
   white-space: nowrap;
 }
 
-.player-id .badge {
-  flex: 0 0 auto;
-}
-
 .player-actions {
   display: flex;
   flex: 0 0 auto;
@@ -1367,10 +1337,6 @@ button {
 @media (max-width: 860px) {
   .about-grid {
     grid-template-columns: 1fr;
-  }
-
-  .player-badge {
-    display: none;
   }
 
   .player-bar .brand-text {
