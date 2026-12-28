@@ -8,7 +8,7 @@
   GAMES.forEach(function (g) { byId[g.id] = g; });
 
   var LOAD_HINTS = {
-    postal2: 'The 150 MB runtime lives on the game host; the 4.8 GB game archive streams from the upstream mirror on each start (a first boot pulls several GB and can take minutes). Click the game window to capture the mouse.',
+    postal2: 'POSTAL 2 starts loading on its own. First launch streams up to 4.8 GB of game data from mirror CDNs — usually a few minutes; downloaded chunks are saved in your browser, so later launches start much faster. Click the game window or the Capture mouse button to lock the mouse; Esc releases it.',
     'gta-v': 'Loading the GTA V browser port from gta5-87g.pages.dev — use the settings bar to change FPS, resolution, shadows and the graphics profile. Changing a setting reloads the game.',
     cs2: 'The 15 MB frontend lives on the game host; map models, textures and weapons stream from the CS2GO CDN as a match loads. Desktop Chromium only.',
     codz: 'Loading Kino der Toten — maps, textures, models and audio (799 MB) come from the game host.',
@@ -39,10 +39,11 @@
   /* Resolve a game entry against the hosting map (see static/hosting.js). */
   function gameURL(g) {
     var base = HOSTS[g.id];
-    if (base) {
-      return String(base).replace(/\/+$/, '') + '/' + (g.hostPath || 'index.html');
-    }
-    return g.path;
+    var url = base
+      ? String(base).replace(/\/+$/, '') + '/' + (g.hostPath || 'index.html')
+      : g.path;
+    if (g.autostart) url += (url.indexOf('?') === -1 ? '?' : '&') + 'autostart';
+    return url;
   }
 
   function controlsHTML(g) {
