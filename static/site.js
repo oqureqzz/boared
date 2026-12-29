@@ -15,7 +15,10 @@
     celeste: 'Celeste downloads its 30 game-asset parts (613 MB) from the game host and unpacks them in memory — this can take a moment. Keep this tab open.',
     cruelty: 'Loading Cruelty Squad — the 586 MB Godot export (28 pack parts) is fetched from the game host and merged in memory. Keep this tab open.',
     minecraft: 'Loading EaglercraftX from the game host (20 MB). Singleplayer is fully local once the page is loaded.',
-    happywheels: 'Loading Happy Wheels from the game host (122 MB). The game, levels and audio are all served locally.'
+    happywheels: 'Loading Happy Wheels from the game host (122 MB). The game, levels and audio are all served locally.',
+    sanandreas: 'Loading San Andreas from the game host — the 986 MB static build is fetched on demand. Start Game → New Game begins the campaign, or Load Game picks a save. Click the game once so keyboard and mouse input reach the frame.',
+    gangbeasts: 'Loading Gang Beasts — the 489 MB Unity WebGL build streams from the game host in 20 MiB parts; this takes a few seconds. Press Space to advance the splash and menus, Esc to go back.',
+    geometrydash: 'Loading Geometry Dash — the 305 MB payload is fetched and cached by the service worker on first launch. Click the canvas and press Space or click to jump; Chrome or Edge 137+ with WebAssembly JSPI is required.'
   };
 
   var FILTERS = [

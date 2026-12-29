@@ -10,12 +10,15 @@
  * a map pointing at the local split game server.
  */
 window.BOARED_HOSTS = {
-  'postal2':     'https://oqureqzz.github.io/boared-postal2/',
-  'gta-v':       'https://oqureqzz.github.io/boared-gta-v/',
-  'happywheels': 'https://oqureqzz.github.io/boared-happy-wheels/',
-  'cs2':         'https://oqureqzz.github.io/boared-cs2/',
-  'codz':        'https://oqureqzz.github.io/boared-cod-zombies/',
-  'celeste':     'https://oqureqzz.github.io/boared-celeste/',
-  'cruelty':     'https://oqureqzz.github.io/boared-cruelty-squad/',
-  'minecraft':   'https://oqureqzz.github.io/boared-minecraft/'
+  'postal2':      'https://oqureqzz.github.io/boared-postal2/',
+  'gta-v':        'https://oqureqzz.github.io/boared-gta-v/',
+  'happywheels':  'https://oqureqzz.github.io/boared-happy-wheels/',
+  'cs2':          'https://oqureqzz.github.io/boared-cs2/',
+  'codz':         'https://oqureqzz.github.io/boared-cod-zombies/',
+  'celeste':      'https://oqureqzz.github.io/boared-celeste/',
+  'cruelty':      'https://oqureqzz.github.io/boared-cruelty-squad/',
+  'minecraft':    'https://oqureqzz.github.io/boared-minecraft/',
+  'sanandreas':   'https://oqureqzz.github.io/boared-gta/',
+  'gangbeasts':   'https://oqureqzz.github.io/boared-gang-beasts/',
+  'geometrydash': 'https://oqureqzz.github.io/boared-geometry-dash/'
 };
