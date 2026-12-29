@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BoarED — Browser Game Portal</title>
-  <meta name="description" content="BoarED is a red-and-black browser game portal: Postal 2, GTA V, Happy Wheels, Counter-Strike 2, Call of Duty Zombies, Celeste, Cruelty Squad, Minecraft, GTA San Andreas, Gang Beasts and Geometry Dash, all playable in one tab.">
+  <meta name="description" content="BoarED is a red-and-black browser game portal: Postal 2, Happy Wheels, Counter-Strike 2, Call of Duty Zombies, Celeste, Cruelty Squad, Minecraft, GTA San Andreas, Gang Beasts and Geometry Dash, all playable in one tab.">
   <meta name="theme-color" content="#070707">
   <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
   <link rel="stylesheet" href="static/style.css">
@@ -31,8 +31,8 @@
       <div class="wrap hero-in">
         <div class="hero-copy">
           <p class="eyebrow">Red-and-black browser game portal</p>
-          <h1 id="hero-title">Eleven legends.<br><span>One tab.</span></h1>
-          <p class="lede">Postal 2, GTA V, Happy Wheels, Counter-Strike 2, Call of Duty Zombies, Celeste, Cruelty Squad, Minecraft, GTA San Andreas, Gang Beasts and Geometry Dash — the browser ports that matter, collected in one place. Every title runs in the browser, and the boar is already on the sticks.</p>
+          <h1 id="hero-title">Ten legends.<br><span>One tab.</span></h1>
+          <p class="lede">Postal 2, Happy Wheels, Counter-Strike 2, Call of Duty Zombies, Celeste, Cruelty Squad, Minecraft, GTA San Andreas, Gang Beasts and Geometry Dash — the browser ports that matter, collected in one place. Every title runs in the browser, and the boar is already on the sticks.</p>
           <div class="hero-actions">
             <a class="btn btn-red" href="#games">Browse games</a>
           </div>
@@ -48,11 +48,11 @@
         <dl class="hero-stats" aria-label="Portal facts">
           <div>
             <dt>Games</dt>
-            <dd>11</dd>
+            <dd>10</dd>
           </div>
           <div>
             <dt>In browser</dt>
-            <dd>11</dd>
+            <dd>10</dd>
           </div>
         </dl>
       </div>
@@ -83,7 +83,7 @@
 
         <div class="empty" id="empty" hidden>
           <h3>No games match</h3>
-          <p>Try another search or clear the filters to see all eleven titles.</p>
+          <p>Try another search or clear the filters to see all ten titles.</p>
           <button class="btn btn-ghost btn-sm" id="clear-filters" type="button">Clear filters</button>
         </div>
 
@@ -93,7 +93,6 @@
             <p>The catalogue needs JavaScript, but you can open any game directly:</p>
             <p>
               <a href="games/postal2/index.html">Postal 2</a> ·
-              <a href="games/gta-v/index.html">GTA V</a> ·
               <a href="games/happy-wheels/index.html">Happy Wheels</a> ·
               <a href="games/cs2/index.html">Counter-Strike 2</a> ·
               <a href="games/cod-zombies/index.html">CoD Zombies</a> ·
@@ -123,12 +122,11 @@
         <div class="about-grid">
           <article class="info-card">
             <h3>What lives on the BoarED hosts</h3>
-            <p>Every game runs in the browser. This menu is one static site, and each of the eleven games has its own static folder ready for its own GitHub Page. Ten game folders are hosted by BoarED — eight complete local builds plus the Postal 2 runtime and the CS2GO frontend, which stream their large data on demand. GTA V is a small settings wrapper around the community PlayGTA5 web port.</p>
+            <p>Every game runs in the browser. This menu is one static site, and each of the ten games has its own static folder ready for its own GitHub Page. All ten game folders are hosted by BoarED — eight complete local builds plus the Postal 2 runtime and the CS2GO frontend, which stream their large data on demand.</p>
             <ul class="info-list">
               <li>Happy Wheels (122 MB), Celeste (746 MB), Cruelty Squad (586 MB), Kino der Toten (799 MB), EaglercraftX (20 MB), San Andreas (986 MB), Gang Beasts (489 MB) and Geometry Dash (305 MB) are complete local builds.</li>
               <li>Postal 2 ships its 150 MB WebAssembly runtime here; the 4.8 GB game data streams on demand from the upstream mirror.</li>
               <li>CS2GO ships its 15 MB frontend here; maps and weapon assets stream from the CS2GO CDN when a match loads.</li>
-              <li>GTA V is a ~15 KB wrapper page with FPS, resolution, shadows and profile controls; the game itself streams from <code>gta5-87g.pages.dev</code>.</li>
             </ul>
           </article>
 
@@ -138,7 +136,6 @@
             <ul class="info-list">
               <li><strong>Postal 2</strong> — game data chunks (4.8 GB) come from the <code>web-ports/postal-2</code> mirror on raw.githubusercontent.com; the first launch can pull several gigabytes before the first level appears.</li>
               <li><strong>Counter-Strike 2</strong> — models, textures and maps come from the official CS2GO asset CDN (<code>a.cs2go.3kh0.net</code>).</li>
-              <li><strong>GTA V</strong> — the PlayGTA5 port and its game data are served by <code>gta5-87g.pages.dev</code>; the port needs WebGPU and a network that can reach it.</li>
               <li><strong>Minecraft</strong> — singleplayer is fully local; multiplayer connects to the public servers listed in the game's menu.</li>
               <li><strong>Geometry Dash</strong> — the 305 MB payload is served from the BoarED game host; online level search, account login and Boomlings/Newgrounds extras are optional and use third-party services.</li>
               <li>Everything else (including San Andreas and Gang Beasts) is loaded from the BoarED game hosts only.</li>
@@ -157,8 +154,8 @@
 
           <article class="info-card">
             <h3>Credits &amp; legal</h3>
-            <p>These are fan-made browser ports. Credit belongs to their authors: <strong>thirstygithub/postal2</strong> (data mirror: <strong>web-ports/postal-2</strong>), <strong>shadany7824/playgta5</strong> (GTA V browser port), <strong>Nawsif/host</strong> (Happy Wheels build), <strong>3kh0/cs2go</strong>, <strong>GoofyAhhBro69420/COD-ZOMBIES</strong>, <strong>MercuryWorkshop/celeste-wasm</strong> (Webleste frontend; asset mirror: <strong>gamebackup/celeste</strong>), <strong>web-ports/cruelty-squad</strong>, <strong>Sunny235236/Eaglercraft-1.8.8</strong>, <strong>Sir-Teo/web-gta</strong> (San Andreas), <strong>teaserlua/GangBeast-WebPort</strong> (Gang Beasts Unity WebGL) and <strong>Ale7208/Geometry-Dash-Webport</strong> (with payload from <strong>Ale7208/geometry-dash-wasm</strong>).</p>
-            <p>The BoarED boar mascot is original artwork made for this portal; the covers and gallery screenshots are in-game captures of the running browser ports (GTA V uses an official Rockstar PC screenshot). Game key art and trademarks belong to their respective publishers and are used for identification only; this is an unofficial fan portal and is not affiliated with or endorsed by any of them.</p>
+            <p>These are fan-made browser ports. Credit belongs to their authors: <strong>thirstygithub/postal2</strong> (data mirror: <strong>web-ports/postal-2</strong>), <strong>Nawsif/host</strong> (Happy Wheels build), <strong>3kh0/cs2go</strong>, <strong>GoofyAhhBro69420/COD-ZOMBIES</strong>, <strong>MercuryWorkshop/celeste-wasm</strong> (Webleste frontend; asset mirror: <strong>gamebackup/celeste</strong>), <strong>web-ports/cruelty-squad</strong>, <strong>Sunny235236/Eaglercraft-1.8.8</strong>, <strong>Sir-Teo/web-gta</strong> (San Andreas), <strong>teaserlua/GangBeast-WebPort</strong> (Gang Beasts Unity WebGL) and <strong>Ale7208/Geometry-Dash-Webport</strong> (with payload from <strong>Ale7208/geometry-dash-wasm</strong>).</p>
+            <p>The BoarED boar mascot is original artwork made for this portal; the covers and gallery screenshots are in-game captures of the running browser ports. Game key art and trademarks belong to their respective publishers and are used for identification only; this is an unofficial fan portal and is not affiliated with or endorsed by any of them.</p>
           </article>
         </div>
       </div>
@@ -172,12 +169,11 @@
           <img class="brand-mark" src="img/boar-mark.svg" alt="" width="28" height="28">
           <span>Boar<span class="brand-red">ED</span></span>
         </a>
-        <p class="footer-note">Red and black, nothing else. Fan-made browser ports; GTA V streams from the community PlayGTA5 port at gta5-87g.pages.dev.</p>
+        <p class="footer-note">Red and black, nothing else. Fan-made browser ports, all running in your browser.</p>
       </div>
       <nav aria-label="Footer">
         <a href="#games">Games</a>
         <a href="#about">About</a>
-        <a href="play.html?game=gta-v">GTA V</a>
       </nav>
     </div>
   </footer>

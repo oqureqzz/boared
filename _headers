@@ -19,7 +19,3 @@
 
 /img/*
   Cache-Control: public, max-age=604800
-
-# GTA V fallback wrapper (only used when games/gta-v is not on its own host)
-/games/gta-v/*
-  Cache-Control: public, max-age=0, must-revalidate
